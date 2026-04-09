@@ -1,0 +1,26 @@
+# Ignore Laravel dependencies and local environment files for SolvePoint
+SolvePoint/vendor/
+SolvePoint/node_modules/
+SolvePoint/.env
+SolvePoint/.env.*
+SolvePoint/.phpunit.result.cache
+SolvePoint/.DS_Store
+SolvePoint/public/hot
+SolvePoint/storage/*.key
+SolvePoint/storage/*.log
+SolvePoint/storage/**/*.log
+SolvePoint/storage/framework/cache/data
+SolvePoint/storage/framework/sessions
+SolvePoint/storage/framework/views
+SolvePoint/storage/app/public
+SolvePoint/storage/app/private
+SolvePoint/bootstrap/cache/*.php
+
+# Ignore IDE/editor folders
+SolvePoint/.idea/
+SolvePoint/.vscode/
+
+# Ignore compiled assets
+SolvePoint/public/build/
+SolvePoint/public/dist-admin/
+SolvePoint/public/dist-front/
